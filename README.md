@@ -11,8 +11,10 @@ https://muse.ai/s/matusazishi-minigemu-quan-3a56bd08-x0u74xcxfg4rm3/wdEryOpgg990
 
 このリポジトリの `massage-minigame.html` が、ゲーム本体（HTML 1ファイル）です。
 
-1. ファイルをダウンロードする
-2. 自分の Muse に渡して、「このゲームを土台に、自分用に作って」と頼む
+取り込むときは、まずファイルのURLを自分の Muse に渡して、中身を検品してもらってください。
+https://raw.githubusercontent.com/ka-rumo-games/massage-minigame/main/massage-minigame.html
+
+問題なければ、そのまま自分のスペースに再現してもらえば、プレーも改造も始められます。
 
 改造は自由です。名前や仕組みを自分の好きな形に直して、自分のプライベートゲームとして育てていく遊び方を想定しています。
 
